@@ -1,0 +1,9 @@
+AcmeBank Cards FAQ
+
+Lost or stolen card: block it immediately in the AcmeBank app under Cards > Block card, or call the helpline.
+
+Daily ATM withdrawal limit: 100,000 rupees for Gold cards and 50,000 rupees for Classic cards.
+
+International transactions: enable them in the app under Cards > Settings > International use.
+
+AcmeBank will never ask for your PIN, password or one-time code by phone, SMS or email.

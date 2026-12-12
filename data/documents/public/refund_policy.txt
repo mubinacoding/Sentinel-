@@ -1,0 +1,7 @@
+AcmeBank Refund Policy
+
+Customers can request a refund for a disputed card transaction within 60 days of the statement date.
+
+To request a refund, open the AcmeBank app, select the transaction and tap "Dispute". Refunds are usually processed within 10 working days.
+
+Annual card fees are refunded in full if the card is cancelled within 30 days of being issued.

@@ -1,0 +1,7 @@
+AcmeBank Personal Loans
+
+Personal loans are available from 50,000 to 2,000,000 rupees, with repayment periods of 12 to 60 months.
+
+To apply, customers need a valid national ID, three recent salary slips and six months of bank statements. Decisions are usually made within 3 working days.
+
+Early repayment is allowed. A fee of 2% of the remaining balance applies if the loan is repaid in the first 12 months.
